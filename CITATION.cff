@@ -10,7 +10,7 @@ authors:
     affiliation: Disentangle Lab
 url: https://github.com/Disentangle-Lab/Khipu-ML
 repository-code: https://github.com/Disentangle-Lab/Khipu-ML
-license: MIT
+license: Apache-2.0
 date-released: "2026-06-30"
 preferred-citation:
   type: article
