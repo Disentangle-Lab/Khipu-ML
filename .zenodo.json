@@ -1,0 +1,21 @@
+{
+  "title": "Khipu-ML: Structural Pattern Mining, Provenance Classification, and Santa Valley Validation in Inka Khipus",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "description": "Reproducible machine-learning pipeline, unsupervised clustering, provenance classification, cataloger-confound audits, and computational validation of the Santa Valley match across the Open Khipu Repository (OKR v2.1.0). Companion to arXiv:2607.00185. Licensed under Apache-2.0 (see LICENSE and NOTICE).",
+  "keywords": [
+    "Inka khipu",
+    "quipu",
+    "Andean archaeology",
+    "machine learning",
+    "Open Khipu Repository",
+    "computational archaeology"
+  ]
+}

@@ -1,17 +1,18 @@
 cff-version: 1.2.0
 message: If you use this work, please cite the paper below.
 title: khipu-ml
-version: "1.0.0"
+version: "1.0.1"
 doi: 10.5281/zenodo.24619584
 authors:
   - family-names: Contreras
     given-names: Maria
     alias: macmaky
     affiliation: Disentangle Lab
+    orcid: "https://orcid.org/0009-0003-0749-4971"
 url: https://github.com/Disentangle-Lab/Khipu-ML
 repository-code: https://github.com/Disentangle-Lab/Khipu-ML
 license: Apache-2.0
-date-released: "2026-06-30"
+date-released: "2026-12-06"
 preferred-citation:
   type: article
   authors:
