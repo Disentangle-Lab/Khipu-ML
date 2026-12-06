@@ -113,3 +113,5 @@ outputs/       figures & full JSON (gitignored)
   url   = {https://doi.org/10.5281/zenodo.18025748}
 }
 ```
+
+**Author:** Maria Contreras (Disentangle Lab · ORCID: [0009-0003-0749-4971](https://orcid.org/0009-0003-0749-4971))
